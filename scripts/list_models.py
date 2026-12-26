@@ -29,7 +29,8 @@ while True:
         break
 
 # models that can write text but are meant for images, speech and so on are no use here
-NOT_FOR_US = ("image", "imagen", "veo", "tts", "live", "audio", "transcribe", "embedding", "robotics")
+NOT_FOR_US = ("image", "imagen", "veo", "tts", "live", "audio", "transcribe", "embedding", "robotics",
+              "banana", "lyria", "omni", "antigravity", "deep-research", "computer-use")
 
 
 def show(title, method, skip=()):
