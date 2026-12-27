@@ -1,0 +1,328 @@
+[
+  {
+    "id": "Q01",
+    "set": "dev",
+    "answerable": true,
+    "question": "How do I change the message of my last commit?",
+    "expected": [
+      [
+        "Chapter 2",
+        "Undoing Things"
+      ]
+    ],
+    "keywords": [
+      "--amend"
+    ]
+  },
+  {
+    "id": "Q02",
+    "set": "dev",
+    "answerable": true,
+    "question": "What is the difference between git fetch and git pull?",
+    "expected": [
+      [
+        "Chapter 2",
+        "Working with Remotes"
+      ]
+    ],
+    "keywords": [
+      "merge"
+    ]
+  },
+  {
+    "id": "Q03",
+    "set": "dev",
+    "answerable": true,
+    "question": "How do I create a new branch and switch to it in one command?",
+    "expected": [
+      [
+        "Chapter 3",
+        "Basic Branching and Merging"
+      ]
+    ],
+    "keywords": [
+      "checkout -b",
+      "switch -c"
+    ]
+  },
+  {
+    "id": "Q04",
+    "set": "dev",
+    "answerable": true,
+    "question": "What does git stash do?",
+    "expected": [
+      [
+        "Chapter 7",
+        "Stashing and Cleaning"
+      ]
+    ],
+    "keywords": [
+      "dirty",
+      "stash"
+    ]
+  },
+  {
+    "id": "Q05",
+    "set": "dev",
+    "answerable": true,
+    "question": "How do I tell Git to ignore certain files?",
+    "expected": [
+      [
+        "Chapter 2",
+        "Recording Changes to the Repository"
+      ]
+    ],
+    "keywords": [
+      ".gitignore"
+    ]
+  },
+  {
+    "id": "Q06",
+    "set": "dev",
+    "answerable": true,
+    "question": "What is the difference between a lightweight tag and an annotated tag?",
+    "expected": [
+      [
+        "Chapter 2",
+        "Tagging"
+      ]
+    ],
+    "keywords": [
+      "annotated",
+      "lightweight"
+    ]
+  },
+  {
+    "id": "Q07",
+    "set": "dev",
+    "answerable": true,
+    "question": "How is rebasing different from merging?",
+    "expected": [
+      [
+        "Chapter 3",
+        "Rebasing"
+      ]
+    ],
+    "keywords": [
+      "rebase",
+      "linear"
+    ]
+  },
+  {
+    "id": "Q08",
+    "set": "test",
+    "answerable": true,
+    "question": "How do I set my name and email address for my commits?",
+    "expected": [
+      [
+        "Chapter 1",
+        "First-Time Git Setup"
+      ]
+    ],
+    "keywords": [
+      "user.name"
+    ]
+  },
+  {
+    "id": "Q09",
+    "set": "test",
+    "answerable": true,
+    "question": "How can I unstage a file I added by mistake?",
+    "expected": [
+      [
+        "Chapter 2",
+        "Undoing Things"
+      ]
+    ],
+    "keywords": [
+      "git reset head",
+      "restore --staged",
+      "reset"
+    ]
+  },
+  {
+    "id": "Q10",
+    "set": "test",
+    "answerable": true,
+    "question": "How do I set up a local branch that tracks a remote branch?",
+    "expected": [
+      [
+        "Chapter 3",
+        "Remote Branches"
+      ]
+    ],
+    "keywords": [
+      "tracking",
+      "--track"
+    ]
+  },
+  {
+    "id": "Q11",
+    "set": "test",
+    "answerable": true,
+    "question": "What are Git hooks and where are they stored?",
+    "expected": [
+      [
+        "Chapter 8",
+        "Git Hooks"
+      ]
+    ],
+    "keywords": [
+      ".git/hooks"
+    ]
+  },
+  {
+    "id": "Q12",
+    "set": "test",
+    "answerable": true,
+    "question": "How do I squash several commits into one?",
+    "expected": [
+      [
+        "Chapter 7",
+        "Rewriting History"
+      ]
+    ],
+    "keywords": [
+      "squash",
+      "rebase -i"
+    ]
+  },
+  {
+    "id": "Q13",
+    "set": "test",
+    "answerable": true,
+    "question": "What does git bisect do?",
+    "expected": [
+      [
+        "Chapter 7",
+        "Debugging with Git"
+      ]
+    ],
+    "keywords": [
+      "bisect",
+      "binary search"
+    ]
+  },
+  {
+    "id": "Q14",
+    "set": "test",
+    "answerable": true,
+    "question": "What is the difference between the soft, mixed and hard modes of git reset?",
+    "expected": [
+      [
+        "Chapter 7",
+        "Reset Demystified"
+      ]
+    ],
+    "keywords": [
+      "--soft",
+      "--hard",
+      "--mixed"
+    ]
+  },
+  {
+    "id": "Q15",
+    "set": "test",
+    "answerable": true,
+    "question": "What is a blob object in Git?",
+    "expected": [
+      [
+        "Chapter 10",
+        "Git Objects"
+      ]
+    ],
+    "keywords": [
+      "blob"
+    ]
+  },
+  {
+    "id": "Q16",
+    "set": "dev",
+    "answerable": false,
+    "question": "What is the capital of France?",
+    "expected": [],
+    "keywords": [],
+    "note": "far from the topic"
+  },
+  {
+    "id": "Q17",
+    "set": "dev",
+    "answerable": false,
+    "question": "How do I set up a GitHub Actions workflow?",
+    "expected": [],
+    "keywords": [],
+    "note": "near the topic, not in the book"
+  },
+  {
+    "id": "Q18",
+    "set": "dev",
+    "answerable": false,
+    "question": "How do I use Git LFS to store large files?",
+    "expected": [],
+    "keywords": [],
+    "note": "near the topic, not in the book"
+  },
+  {
+    "id": "Q19",
+    "set": "dev",
+    "answerable": false,
+    "question": "How do I write a SQL JOIN query?",
+    "expected": [],
+    "keywords": [],
+    "note": "far from the topic"
+  },
+  {
+    "id": "Q20",
+    "set": "dev",
+    "answerable": false,
+    "question": "How do I use a CODEOWNERS file to assign reviewers?",
+    "expected": [],
+    "keywords": [],
+    "note": "near the topic, not in the book"
+  },
+  {
+    "id": "Q21",
+    "set": "test",
+    "answerable": false,
+    "question": "What is the best pizza topping?",
+    "expected": [],
+    "keywords": [],
+    "note": "far from the topic"
+  },
+  {
+    "id": "Q22",
+    "set": "test",
+    "answerable": false,
+    "question": "How do I turn on branch protection rules on GitHub?",
+    "expected": [],
+    "keywords": [],
+    "note": "near the topic, not in the book"
+  },
+  {
+    "id": "Q23",
+    "set": "test",
+    "answerable": false,
+    "question": "How do I configure Dependabot to update my dependencies?",
+    "expected": [],
+    "keywords": [],
+    "note": "near the topic, not in the book"
+  },
+  {
+    "id": "Q24",
+    "set": "test",
+    "answerable": false,
+    "question": "How do I set up GitLab CI pipelines?",
+    "expected": [],
+    "keywords": [],
+    "note": "near the topic, not in the book (GitLab server setup is covered, CI is not)"
+  },
+  {
+    "id": "Q25",
+    "set": "test",
+    "answerable": false,
+    "question": "How do I install Python on Windows?",
+    "expected": [],
+    "keywords": [],
+    "note": "far from the topic"
+  }
+]

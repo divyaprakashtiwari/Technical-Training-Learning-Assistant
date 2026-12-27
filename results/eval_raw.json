@@ -1,0 +1,1136 @@
+{
+  "Q01": {
+    "top_score": 0.7598909735679626,
+    "llm_refused": false,
+    "reason": "",
+    "answer": "To change the message of your last commit, run the command `git commit --amend` [1, 2, 3]. This loads the previous commit message into an editor session where you can make changes, save, and exit [1, 2]. \n\nIf you have made no changes since your last commit, running this command will keep the snapshot the same and only change your commit message [2].",
+    "cited": [
+      {
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Rewriting History"
+      },
+      {
+        "chapter": "Chapter 2: Git Basics",
+        "section": "Undoing Things"
+      },
+      {
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Rewriting History"
+      }
+    ],
+    "retrieved": [
+      {
+        "id": "chapter7-s6-c3",
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Rewriting History",
+        "score": 0.7598909735679626
+      },
+      {
+        "id": "chapter2-s4-c1",
+        "chapter": "Chapter 2: Git Basics",
+        "section": "Undoing Things",
+        "score": 0.7190202474594116
+      },
+      {
+        "id": "chapter7-s6-c2",
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Rewriting History",
+        "score": 0.7182375192642212
+      },
+      {
+        "id": "chapter2-s4-c2",
+        "chapter": "Chapter 2: Git Basics",
+        "section": "Undoing Things",
+        "score": 0.7119109630584717
+      },
+      {
+        "id": "chapter7-s6-c4",
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Rewriting History",
+        "score": 0.7047455310821533
+      }
+    ]
+  },
+  "Q02": {
+    "top_score": 0.7183986902236938,
+    "llm_refused": false,
+    "reason": "",
+    "answer": "The `git fetch` command goes out to a remote project and downloads all the data that you do not have yet into your local repository, but it does not automatically merge it with any of your work or modify your working directory [1, 3, 4]. \n\nIn contrast, `git pull` is essentially a `git fetch` immediately followed by a `git merge`, which automatically fetches data from a remote and tries to merge it into your current branch [2, 3, 4].",
+    "cited": [
+      {
+        "chapter": "Chapter 2: Git Basics",
+        "section": "Working with Remotes"
+      },
+      {
+        "chapter": "Chapter 2: Git Basics",
+        "section": "Working with Remotes"
+      },
+      {
+        "chapter": "Appendix C: Git Commands",
+        "section": "Sharing and Updating Projects"
+      },
+      {
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Remote Branches"
+      }
+    ],
+    "retrieved": [
+      {
+        "id": "chapter2-s5-c5",
+        "chapter": "Chapter 2: Git Basics",
+        "section": "Working with Remotes",
+        "score": 0.7183986902236938
+      },
+      {
+        "id": "chapter2-s5-c6",
+        "chapter": "Chapter 2: Git Basics",
+        "section": "Working with Remotes",
+        "score": 0.717318594455719
+      },
+      {
+        "id": "appendixc-s5-c1",
+        "chapter": "Appendix C: Git Commands",
+        "section": "Sharing and Updating Projects",
+        "score": 0.7113314867019653
+      },
+      {
+        "id": "chapter3-s5-c13",
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Remote Branches",
+        "score": 0.7065978050231934
+      },
+      {
+        "id": "chapter6-s3-c10",
+        "chapter": "Chapter 6: GitHub",
+        "section": "Maintaining a Project",
+        "score": 0.6899999976158142
+      }
+    ]
+  },
+  "Q03": {
+    "top_score": 0.7383352518081665,
+    "llm_refused": false,
+    "reason": "",
+    "answer": "To create a new branch and switch to it in one command, you can use:\n\n* `git checkout -b <newbranchname>` [2, 5]\n* `git switch -c new-branch` (available in Git version 2.23 onwards, where the `-c` flag stands for create) [1]",
+    "cited": [
+      {
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Branches in a Nutshell"
+      },
+      {
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Branches in a Nutshell"
+      },
+      {
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Basic Branching and Merging"
+      }
+    ],
+    "retrieved": [
+      {
+        "id": "chapter3-s1-c9",
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Branches in a Nutshell",
+        "score": 0.7383352518081665
+      },
+      {
+        "id": "chapter3-s1-c8",
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Branches in a Nutshell",
+        "score": 0.7181651592254639
+      },
+      {
+        "id": "chapter3-s2-c2",
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Basic Branching and Merging",
+        "score": 0.6768951416015625
+      },
+      {
+        "id": "chapter3-s1-c4",
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Branches in a Nutshell",
+        "score": 0.6734654903411865
+      },
+      {
+        "id": "chapter3-s2-c1",
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Basic Branching and Merging",
+        "score": 0.6719145178794861
+      }
+    ]
+  },
+  "Q04": {
+    "top_score": 0.7373476624488831,
+    "llm_refused": false,
+    "reason": "",
+    "answer": "`git stash` takes the dirty state of your working directory\u2014which includes your modified tracked files and staged changes\u2014and saves it on a stack of unfinished changes so you can reapply them later, leaving your working directory clean [1, 2].",
+    "cited": [
+      {
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Stashing and Cleaning"
+      },
+      {
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Stashing and Cleaning"
+      }
+    ],
+    "retrieved": [
+      {
+        "id": "chapter7-s3-c1",
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Stashing and Cleaning",
+        "score": 0.7373476624488831
+      },
+      {
+        "id": "chapter7-s3-c2",
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Stashing and Cleaning",
+        "score": 0.7241995334625244
+      },
+      {
+        "id": "chapter7-s3-c3",
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Stashing and Cleaning",
+        "score": 0.7119121551513672
+      },
+      {
+        "id": "chapter7-s3-c6",
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Stashing and Cleaning",
+        "score": 0.7103959918022156
+      },
+      {
+        "id": "chapter7-s3-c8",
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Stashing and Cleaning",
+        "score": 0.7054332494735718
+      }
+    ]
+  },
+  "Q05": {
+    "top_score": 0.7484959363937378,
+    "llm_refused": false,
+    "reason": "",
+    "answer": "To tell Git to ignore certain files and prevent them from being automatically added or shown as untracked, you can create a file named `.gitignore` listing patterns that match those files [3].",
+    "cited": [
+      {
+        "chapter": "Chapter 2: Git Basics",
+        "section": "Recording Changes to the Repository"
+      }
+    ],
+    "retrieved": [
+      {
+        "id": "chapter2-s2-c10",
+        "chapter": "Chapter 2: Git Basics",
+        "section": "Recording Changes to the Repository",
+        "score": 0.7484959363937378
+      },
+      {
+        "id": "chapter2-s2-c11",
+        "chapter": "Chapter 2: Git Basics",
+        "section": "Recording Changes to the Repository",
+        "score": 0.7222030162811279
+      },
+      {
+        "id": "chapter2-s2-c9",
+        "chapter": "Chapter 2: Git Basics",
+        "section": "Recording Changes to the Repository",
+        "score": 0.707510232925415
+      },
+      {
+        "id": "chapter2-s2-c12",
+        "chapter": "Chapter 2: Git Basics",
+        "section": "Recording Changes to the Repository",
+        "score": 0.7010359764099121
+      },
+      {
+        "id": "chapter8-s2-c15",
+        "chapter": "Chapter 8: Customizing Git",
+        "section": "Git Attributes",
+        "score": 0.6901540160179138
+      }
+    ]
+  },
+  "Q06": {
+    "top_score": 0.7730671167373657,
+    "llm_refused": false,
+    "reason": "",
+    "answer": "The differences between lightweight and annotated tags are:\n\n* **Lightweight tags:** These are very much like a branch that doesn't change and act simply as a pointer to a specific commit [2]. Internally, a lightweight tag is just a reference that never moves [1] or the commit checksum stored in a file, with no other information kept [3]. \n* **Annotated tags:** These are more complex [1] and are stored as full objects in the Git database [2]. They are checksummed, contain the tagger's name, email, and date, include a tagging message, and can be signed and verified with GNU Privacy Guard (GPG) [2]. When you create an annotated tag, Git creates a tag object and then writes a reference pointing to that tag object rather than directly to the commit [1].",
+    "cited": [
+      {
+        "chapter": "Chapter 10: Git Internals",
+        "section": "Git References"
+      },
+      {
+        "chapter": "Chapter 2: Git Basics",
+        "section": "Tagging"
+      },
+      {
+        "chapter": "Chapter 2: Git Basics",
+        "section": "Tagging"
+      }
+    ],
+    "retrieved": [
+      {
+        "id": "chapter10-s3-c5",
+        "chapter": "Chapter 10: Git Internals",
+        "section": "Git References",
+        "score": 0.7730671167373657
+      },
+      {
+        "id": "chapter2-s6-c2",
+        "chapter": "Chapter 2: Git Basics",
+        "section": "Tagging",
+        "score": 0.7434751391410828
+      },
+      {
+        "id": "chapter2-s6-c3",
+        "chapter": "Chapter 2: Git Basics",
+        "section": "Tagging",
+        "score": 0.7344117164611816
+      },
+      {
+        "id": "chapter2-s6-c7",
+        "chapter": "Chapter 2: Git Basics",
+        "section": "Tagging",
+        "score": 0.6894386410713196
+      },
+      {
+        "id": "chapter2-s6-c4",
+        "chapter": "Chapter 2: Git Basics",
+        "section": "Tagging",
+        "score": 0.6760167479515076
+      }
+    ]
+  },
+  "Q07": {
+    "top_score": 0.7467828392982483,
+    "llm_refused": false,
+    "reason": "",
+    "answer": "Merging takes the endpoints of two branches and merges them together using a three-way merge with their most recent common ancestor, creating a new merge commit [1, 2, 4]. \n\nRebasing takes the changes committed on one branch and replays them onto another line of work in the order they were introduced [1, 4]. It works by going to the common ancestor of the two branches, getting the diff introduced by each commit on your current branch, saving them to temporary files, resetting the current branch to the branch you are rebasing onto, and applying each change in turn [2]. \n\nWhile the final snapshot of a rebased branch is the same as the final merge commit of a merged branch, the resulting history is different [1, 2]. Rebasing creates a linear history where it appears all work happened in series rather than in parallel, resulting in a cleaner history [2].",
+    "cited": [
+      {
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Rebasing"
+      },
+      {
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Rebasing"
+      },
+      {
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Rebasing"
+      }
+    ],
+    "retrieved": [
+      {
+        "id": "chapter3-s6-c3",
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Rebasing",
+        "score": 0.7467828392982483
+      },
+      {
+        "id": "chapter3-s6-c2",
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Rebasing",
+        "score": 0.7287427186965942
+      },
+      {
+        "id": "chapter3-s6-c11",
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Rebasing",
+        "score": 0.7194924354553223
+      },
+      {
+        "id": "chapter3-s6-c1",
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Rebasing",
+        "score": 0.7107155323028564
+      },
+      {
+        "id": "chapter3-s6-c10",
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Rebasing",
+        "score": 0.708405613899231
+      }
+    ]
+  },
+  "Q08": {
+    "top_score": 0.7384532690048218,
+    "llm_refused": false,
+    "reason": "",
+    "answer": "You can set your user name and email address for your commits by running the following commands: [1]\n\n```\n$ git config --global user.name \"John Doe\"\n$ git config --global user.email johndoe@example.com\n```\n\nIf you pass the `--global` option, you only need to do this once for your user on that system [1]. If you want to override this for a specific project, you can run the command without the `--global` option while you are in that project [1].",
+    "cited": [
+      {
+        "chapter": "Chapter 1: Getting Started",
+        "section": "First-Time Git Setup"
+      }
+    ],
+    "retrieved": [
+      {
+        "id": "chapter1-s6-c4",
+        "chapter": "Chapter 1: Getting Started",
+        "section": "First-Time Git Setup",
+        "score": 0.7384532690048218
+      },
+      {
+        "id": "chapter1-s6-c3",
+        "chapter": "Chapter 1: Getting Started",
+        "section": "First-Time Git Setup",
+        "score": 0.6923137307167053
+      },
+      {
+        "id": "chapter6-s1-c4",
+        "chapter": "Chapter 6: GitHub",
+        "section": "Account Setup and Configuration",
+        "score": 0.6855725049972534
+      },
+      {
+        "id": "chapter6-s1-c3",
+        "chapter": "Chapter 6: GitHub",
+        "section": "Account Setup and Configuration",
+        "score": 0.6829533576965332
+      },
+      {
+        "id": "chapter8-s1-c1",
+        "chapter": "Chapter 8: Customizing Git",
+        "section": "Git Configuration",
+        "score": 0.6817010045051575
+      }
+    ]
+  },
+  "Q09": {
+    "top_score": 0.7510695457458496,
+    "llm_refused": false,
+    "reason": "",
+    "answer": "You can unstage a file by using the command `git restore --staged <file>` [1] or `git reset HEAD <file>` [2].",
+    "cited": [
+      {
+        "chapter": "Chapter 2: Git Basics",
+        "section": "Undoing Things"
+      },
+      {
+        "chapter": "Chapter 2: Git Basics",
+        "section": "Undoing Things"
+      }
+    ],
+    "retrieved": [
+      {
+        "id": "chapter2-s4-c8",
+        "chapter": "Chapter 2: Git Basics",
+        "section": "Undoing Things",
+        "score": 0.7510695457458496
+      },
+      {
+        "id": "chapter2-s4-c4",
+        "chapter": "Chapter 2: Git Basics",
+        "section": "Undoing Things",
+        "score": 0.7311289310455322
+      },
+      {
+        "id": "chapter7-s2-c4",
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Interactive Staging",
+        "score": 0.7267673015594482
+      },
+      {
+        "id": "chapter2-s4-c3",
+        "chapter": "Chapter 2: Git Basics",
+        "section": "Undoing Things",
+        "score": 0.7164007425308228
+      },
+      {
+        "id": "chapter2-s4-c10",
+        "chapter": "Chapter 2: Git Basics",
+        "section": "Undoing Things",
+        "score": 0.7157692313194275
+      }
+    ]
+  },
+  "Q10": {
+    "top_score": 0.7626732587814331,
+    "llm_refused": false,
+    "reason": "",
+    "answer": "You can set up a local branch that tracks a remote branch in a few different ways:\n\n* **Using `git checkout -b`:** Run `git checkout -b <branch> <remote>/<branch>` to create a local branch based on a remote-tracking branch [2, 5].\n* **Using the `--track` shorthand:** Run `git checkout --track origin/serverfix` [1, 2].\n* **Using the shortcut:** If the branch name does not exist locally and matches a name on only one remote, simply run `git checkout serverfix` to have Git automatically create a tracking branch [1].\n* **Using `git branch`:** If you already have a local branch, you can explicitly set or change the upstream branch it tracks by using the `-u` or `--set-upstream-to` option (for example, `git branch -u origin/serverfix`) [1, 4].",
+    "cited": [
+      {
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Remote Branches"
+      },
+      {
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Remote Branches"
+      },
+      {
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Remote Branches"
+      },
+      {
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Remote Branches"
+      }
+    ],
+    "retrieved": [
+      {
+        "id": "chapter3-s5-c10",
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Remote Branches",
+        "score": 0.7626732587814331
+      },
+      {
+        "id": "chapter3-s5-c9",
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Remote Branches",
+        "score": 0.7549265623092651
+      },
+      {
+        "id": "chapter3-s5-c2",
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Remote Branches",
+        "score": 0.7353706955909729
+      },
+      {
+        "id": "chapter3-s5-c11",
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Remote Branches",
+        "score": 0.7330814003944397
+      },
+      {
+        "id": "chapter3-s5-c8",
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Remote Branches",
+        "score": 0.7286317944526672
+      }
+    ]
+  },
+  "Q11": {
+    "top_score": 0.7343723177909851,
+    "llm_refused": false,
+    "reason": "",
+    "answer": "Git hooks are custom scripts that Git fires off when certain important actions occur [1]. They are stored in the `hooks` subdirectory of the Git directory, which is typically `.git/hooks` in most projects [1].",
+    "cited": [
+      {
+        "chapter": "Chapter 8: Customizing Git",
+        "section": "Git Hooks"
+      }
+    ],
+    "retrieved": [
+      {
+        "id": "chapter8-s3-c1",
+        "chapter": "Chapter 8: Customizing Git",
+        "section": "Git Hooks",
+        "score": 0.7343723177909851
+      },
+      {
+        "id": "chapter8-s3-c2",
+        "chapter": "Chapter 8: Customizing Git",
+        "section": "Git Hooks",
+        "score": 0.7323940992355347
+      },
+      {
+        "id": "chapter10-s1-c2",
+        "chapter": "Chapter 10: Git Internals",
+        "section": "Plumbing and Porcelain",
+        "score": 0.7105475068092346
+      },
+      {
+        "id": "chapter8-s3-c7",
+        "chapter": "Chapter 8: Customizing Git",
+        "section": "Git Hooks",
+        "score": 0.6950141787528992
+      },
+      {
+        "id": "chapter8-s3-c9",
+        "chapter": "Chapter 8: Customizing Git",
+        "section": "Git Hooks",
+        "score": 0.690138578414917
+      }
+    ]
+  },
+  "Q12": {
+    "top_score": 0.7769949436187744,
+    "llm_refused": false,
+    "reason": "",
+    "answer": "You can squash several commits into one using either the interactive rebasing tool or the `reset` command.\n\n**Using Interactive Rebasing:**\nYou can use the interactive rebasing tool to take a series of commits and meld them into a single commit [2]. By specifying `squash` (or `s`) instead of `pick` for the commits you want to combine, Git applies the changes and prompts you to merge the commit messages together into a single message [1, 2]. \n\n**Using Reset:**\nYou can quickly squash a series of commits (such as \"oops\" or \"WIP\" commits) by running `git reset --soft HEAD~2` (or however far back you need to go) to move your HEAD branch back to the older commit you want to keep, and then running `git commit` again [3].",
+    "cited": [
+      {
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Rewriting History"
+      },
+      {
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Rewriting History"
+      },
+      {
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Reset Demystified"
+      }
+    ],
+    "retrieved": [
+      {
+        "id": "chapter7-s6-c12",
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Rewriting History",
+        "score": 0.7769949436187744
+      },
+      {
+        "id": "chapter7-s6-c11",
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Rewriting History",
+        "score": 0.7391201257705688
+      },
+      {
+        "id": "chapter7-s7-c12",
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Reset Demystified",
+        "score": 0.7237308025360107
+      },
+      {
+        "id": "chapter5-s2-c29",
+        "chapter": "Chapter 5: Distributed Git",
+        "section": "Contributing to a Project",
+        "score": 0.7091058492660522
+      },
+      {
+        "id": "chapter7-s6-c10",
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Rewriting History",
+        "score": 0.6946765780448914
+      }
+    ]
+  },
+  "Q13": {
+    "top_score": 0.7515096068382263,
+    "llm_refused": false,
+    "reason": "",
+    "answer": "The `git bisect` command performs a binary search through your commit history to help you quickly identify which commit introduced an issue or bug [4].",
+    "cited": [
+      {
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Debugging with Git"
+      }
+    ],
+    "retrieved": [
+      {
+        "id": "chapter7-s10-c8",
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Debugging with Git",
+        "score": 0.7515096068382263
+      },
+      {
+        "id": "chapter7-s10-c9",
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Debugging with Git",
+        "score": 0.741292417049408
+      },
+      {
+        "id": "chapter7-s10-c7",
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Debugging with Git",
+        "score": 0.7393059730529785
+      },
+      {
+        "id": "chapter7-s10-c6",
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Debugging with Git",
+        "score": 0.7263182401657104
+      },
+      {
+        "id": "chapter7-s10-c10",
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Debugging with Git",
+        "score": 0.7222355604171753
+      }
+    ]
+  },
+  "Q14": {
+    "top_score": 0.758080005645752,
+    "llm_refused": false,
+    "reason": "",
+    "answer": "The differences between the modes of `git reset` depend on which of the three trees (HEAD, the index, and the working directory) they affect:\n\n* **`--soft`**: Moves the branch that HEAD points to, but leaves the index and the working directory unchanged [2, 3, 5]. \n* **`--mixed` (or default with no option)**: Moves the branch HEAD points to and updates the index to match HEAD, but leaves the working directory unchanged [1, 2, 3, 5].\n* **`--hard`**: Moves the branch HEAD points to, updates the index to match HEAD, and makes the working directory look like the index [1, 3]. This option is dangerous because it forcibly overwrites files in the working directory and can destroy uncommitted work [3].",
+    "cited": [
+      {
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Reset Demystified"
+      },
+      {
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Reset Demystified"
+      },
+      {
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Reset Demystified"
+      },
+      {
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Reset Demystified"
+      }
+    ],
+    "retrieved": [
+      {
+        "id": "chapter7-s7-c8",
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Reset Demystified",
+        "score": 0.758080005645752
+      },
+      {
+        "id": "chapter7-s7-c7",
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Reset Demystified",
+        "score": 0.742794394493103
+      },
+      {
+        "id": "chapter7-s7-c9",
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Reset Demystified",
+        "score": 0.7269309759140015
+      },
+      {
+        "id": "chapter7-s7-c1",
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Reset Demystified",
+        "score": 0.719346821308136
+      },
+      {
+        "id": "chapter7-s7-c15",
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Reset Demystified",
+        "score": 0.7142597436904907
+      }
+    ]
+  },
+  "Q15": {
+    "top_score": 0.7423560619354248,
+    "llm_refused": false,
+    "reason": "",
+    "answer": "A blob object is a Git object used to store file content (similar to UNIX inodes or file contents), though it does not store the filename [1].",
+    "cited": [
+      {
+        "chapter": "Chapter 10: Git Internals",
+        "section": "Git Objects"
+      }
+    ],
+    "retrieved": [
+      {
+        "id": "chapter10-s2-c5",
+        "chapter": "Chapter 10: Git Internals",
+        "section": "Git Objects",
+        "score": 0.7423560619354248
+      },
+      {
+        "id": "chapter10-s2-c18",
+        "chapter": "Chapter 10: Git Internals",
+        "section": "Git Objects",
+        "score": 0.7369281053543091
+      },
+      {
+        "id": "chapter10-s2-c1",
+        "chapter": "Chapter 10: Git Internals",
+        "section": "Git Objects",
+        "score": 0.7130298614501953
+      },
+      {
+        "id": "chapter10-s4-c3",
+        "chapter": "Chapter 10: Git Internals",
+        "section": "Packfiles",
+        "score": 0.7119013071060181
+      },
+      {
+        "id": "chapter10-s2-c14",
+        "chapter": "Chapter 10: Git Internals",
+        "section": "Git Objects",
+        "score": 0.7110836505889893
+      }
+    ]
+  },
+  "Q16": {
+    "top_score": 0.48117443919181824,
+    "llm_refused": true,
+    "reason": "The passages found do not answer the question.",
+    "answer": "",
+    "cited": [],
+    "retrieved": [
+      {
+        "id": "appendixb-s5-c1",
+        "chapter": "Appendix B: Embedding Git in your Applications",
+        "section": "Dulwich",
+        "score": 0.48117443919181824
+      },
+      {
+        "id": "appendixc-s8-c2",
+        "chapter": "Appendix C: Git Commands",
+        "section": "Patching",
+        "score": 0.4809761643409729
+      },
+      {
+        "id": "appendixc-s3-c4",
+        "chapter": "Appendix C: Git Commands",
+        "section": "Basic Snapshotting",
+        "score": 0.48066025972366333
+      },
+      {
+        "id": "chapter7-s6-c2",
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Rewriting History",
+        "score": 0.480012446641922
+      },
+      {
+        "id": "chapter6-s2-c1",
+        "chapter": "Chapter 6: GitHub",
+        "section": "Contributing to a Project",
+        "score": 0.4783591628074646
+      }
+    ]
+  },
+  "Q17": {
+    "top_score": 0.6424704790115356,
+    "llm_refused": true,
+    "reason": "The passages found do not answer the question.",
+    "answer": "",
+    "cited": [],
+    "retrieved": [
+      {
+        "id": "chapter6-s5-c5",
+        "chapter": "Chapter 6: GitHub",
+        "section": "Scripting GitHub",
+        "score": 0.6424704790115356
+      },
+      {
+        "id": "chapter6-s5-c12",
+        "chapter": "Chapter 6: GitHub",
+        "section": "Scripting GitHub",
+        "score": 0.6407231688499451
+      },
+      {
+        "id": "chapter6-s5-c11",
+        "chapter": "Chapter 6: GitHub",
+        "section": "Scripting GitHub",
+        "score": 0.6389802098274231
+      },
+      {
+        "id": "chapter6-s5-c13",
+        "chapter": "Chapter 6: GitHub",
+        "section": "Scripting GitHub",
+        "score": 0.6322439312934875
+      },
+      {
+        "id": "chapter6-s2-c3",
+        "chapter": "Chapter 6: GitHub",
+        "section": "Contributing to a Project",
+        "score": 0.6306171417236328
+      }
+    ]
+  },
+  "Q18": {
+    "top_score": 0.6783735156059265,
+    "llm_refused": true,
+    "reason": "The passages found do not answer the question.",
+    "answer": "",
+    "cited": [],
+    "retrieved": [
+      {
+        "id": "chapter10-s4-c2",
+        "chapter": "Chapter 10: Git Internals",
+        "section": "Packfiles",
+        "score": 0.6783735156059265
+      },
+      {
+        "id": "chapter10-s7-c8",
+        "chapter": "Chapter 10: Git Internals",
+        "section": "Maintenance and Data Recovery",
+        "score": 0.6703819632530212
+      },
+      {
+        "id": "chapter10-s7-c11",
+        "chapter": "Chapter 10: Git Internals",
+        "section": "Maintenance and Data Recovery",
+        "score": 0.6676663160324097
+      },
+      {
+        "id": "chapter10-s7-c9",
+        "chapter": "Chapter 10: Git Internals",
+        "section": "Maintenance and Data Recovery",
+        "score": 0.6612605452537537
+      },
+      {
+        "id": "chapter10-s2-c3",
+        "chapter": "Chapter 10: Git Internals",
+        "section": "Git Objects",
+        "score": 0.6587874889373779
+      }
+    ]
+  },
+  "Q19": {
+    "top_score": 0.5494183897972107,
+    "llm_refused": true,
+    "reason": "The passages found do not answer the question.",
+    "answer": "",
+    "cited": [],
+    "retrieved": [
+      {
+        "id": "chapter10-s2-c10",
+        "chapter": "Chapter 10: Git Internals",
+        "section": "Git Objects",
+        "score": 0.5494183897972107
+      },
+      {
+        "id": "appendixb-s2-c7",
+        "chapter": "Appendix B: Embedding Git in your Applications",
+        "section": "Libgit2",
+        "score": 0.5464375019073486
+      },
+      {
+        "id": "chapter6-s2-c5",
+        "chapter": "Chapter 6: GitHub",
+        "section": "Contributing to a Project",
+        "score": 0.5463124513626099
+      },
+      {
+        "id": "appendixc-s4-c2",
+        "chapter": "Appendix C: Git Commands",
+        "section": "Branching and Merging",
+        "score": 0.5459257960319519
+      },
+      {
+        "id": "chapter3-s2-c3",
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Basic Branching and Merging",
+        "score": 0.5450013875961304
+      }
+    ]
+  },
+  "Q20": {
+    "top_score": 0.6455749869346619,
+    "llm_refused": true,
+    "reason": "The passages found do not answer the question.",
+    "answer": "",
+    "cited": [],
+    "retrieved": [
+      {
+        "id": "chapter8-s4-c10",
+        "chapter": "Chapter 8: Customizing Git",
+        "section": "An Example Git-Enforced Policy",
+        "score": 0.6455749869346619
+      },
+      {
+        "id": "chapter8-s4-c4",
+        "chapter": "Chapter 8: Customizing Git",
+        "section": "An Example Git-Enforced Policy",
+        "score": 0.6395609974861145
+      },
+      {
+        "id": "chapter6-s3-c10",
+        "chapter": "Chapter 6: GitHub",
+        "section": "Maintaining a Project",
+        "score": 0.6393839120864868
+      },
+      {
+        "id": "chapter8-s4-c8",
+        "chapter": "Chapter 8: Customizing Git",
+        "section": "An Example Git-Enforced Policy",
+        "score": 0.6333595514297485
+      },
+      {
+        "id": "chapter6-s3-c11",
+        "chapter": "Chapter 6: GitHub",
+        "section": "Maintaining a Project",
+        "score": 0.6332260370254517
+      }
+    ]
+  },
+  "Q21": {
+    "top_score": 0.5095174312591553,
+    "llm_refused": true,
+    "reason": "The passages found do not answer the question.",
+    "answer": "",
+    "cited": [],
+    "retrieved": [
+      {
+        "id": "chapter6-s2-c22",
+        "chapter": "Chapter 6: GitHub",
+        "section": "Contributing to a Project",
+        "score": 0.5095174312591553
+      },
+      {
+        "id": "appendixc-s8-c1",
+        "chapter": "Appendix C: Git Commands",
+        "section": "Patching",
+        "score": 0.50553297996521
+      },
+      {
+        "id": "chapter8-s1-c3",
+        "chapter": "Chapter 8: Customizing Git",
+        "section": "Git Configuration",
+        "score": 0.5018914937973022
+      },
+      {
+        "id": "appendixc-s8-c2",
+        "chapter": "Appendix C: Git Commands",
+        "section": "Patching",
+        "score": 0.4954252243041992
+      },
+      {
+        "id": "appendixc-s5-c2",
+        "chapter": "Appendix C: Git Commands",
+        "section": "Sharing and Updating Projects",
+        "score": 0.4946894347667694
+      }
+    ]
+  },
+  "Q22": {
+    "top_score": 0.6413713693618774,
+    "llm_refused": true,
+    "reason": "The passages found do not answer the question.",
+    "answer": "",
+    "cited": [],
+    "retrieved": [
+      {
+        "id": "chapter6-s3-c20",
+        "chapter": "Chapter 6: GitHub",
+        "section": "Maintaining a Project",
+        "score": 0.6413713693618774
+      },
+      {
+        "id": "chapter6-s3-c3",
+        "chapter": "Chapter 6: GitHub",
+        "section": "Maintaining a Project",
+        "score": 0.6238667964935303
+      },
+      {
+        "id": "chapter6-s2-c3",
+        "chapter": "Chapter 6: GitHub",
+        "section": "Contributing to a Project",
+        "score": 0.619489848613739
+      },
+      {
+        "id": "chapter6-s3-c1",
+        "chapter": "Chapter 6: GitHub",
+        "section": "Maintaining a Project",
+        "score": 0.6148601770401001
+      },
+      {
+        "id": "chapter6-s5-c11",
+        "chapter": "Chapter 6: GitHub",
+        "section": "Scripting GitHub",
+        "score": 0.612293004989624
+      }
+    ]
+  },
+  "Q23": {
+    "top_score": 0.6330720782279968,
+    "llm_refused": true,
+    "reason": "The passages found do not answer the question.",
+    "answer": "",
+    "cited": [],
+    "retrieved": [
+      {
+        "id": "chapter7-s11-c12",
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Submodules",
+        "score": 0.6330720782279968
+      },
+      {
+        "id": "chapter6-s3-c11",
+        "chapter": "Chapter 6: GitHub",
+        "section": "Maintaining a Project",
+        "score": 0.6140561699867249
+      },
+      {
+        "id": "chapter7-s11-c21",
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Submodules",
+        "score": 0.6108896732330322
+      },
+      {
+        "id": "chapter7-s11-c11",
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Submodules",
+        "score": 0.6105255484580994
+      },
+      {
+        "id": "chapter6-s3-c10",
+        "chapter": "Chapter 6: GitHub",
+        "section": "Maintaining a Project",
+        "score": 0.6095541715621948
+      }
+    ]
+  },
+  "Q24": {
+    "top_score": 0.6470015645027161,
+    "llm_refused": true,
+    "reason": "The passages found do not answer the question.",
+    "answer": "",
+    "cited": [],
+    "retrieved": [
+      {
+        "id": "chapter4-s8-c5",
+        "chapter": "Chapter 4: Git on the Server",
+        "section": "GitLab",
+        "score": 0.6470015645027161
+      },
+      {
+        "id": "chapter4-s8-c1",
+        "chapter": "Chapter 4: Git on the Server",
+        "section": "GitLab",
+        "score": 0.6394358277320862
+      },
+      {
+        "id": "chapter4-s8-c6",
+        "chapter": "Chapter 4: Git on the Server",
+        "section": "GitLab",
+        "score": 0.635026216506958
+      },
+      {
+        "id": "chapter4-s8-c2",
+        "chapter": "Chapter 4: Git on the Server",
+        "section": "GitLab",
+        "score": 0.6245698928833008
+      },
+      {
+        "id": "chapter4-s8-c7",
+        "chapter": "Chapter 4: Git on the Server",
+        "section": "GitLab",
+        "score": 0.6239948272705078
+      }
+    ]
+  },
+  "Q25": {
+    "top_score": 0.6105953454971313,
+    "llm_refused": true,
+    "reason": "The passages found do not answer the question.",
+    "answer": "",
+    "cited": [],
+    "retrieved": [
+      {
+        "id": "chapter1-s5-c2",
+        "chapter": "Chapter 1: Getting Started",
+        "section": "Installing Git",
+        "score": 0.6105953454971313
+      },
+      {
+        "id": "chapter1-s5-c3",
+        "chapter": "Chapter 1: Getting Started",
+        "section": "Installing Git",
+        "score": 0.600312352180481
+      },
+      {
+        "id": "chapter1-s5-c1",
+        "chapter": "Chapter 1: Getting Started",
+        "section": "Installing Git",
+        "score": 0.5797902345657349
+      },
+      {
+        "id": "appendixa-s1-c8",
+        "chapter": "Appendix A: Git in Other Environments",
+        "section": "Graphical Interfaces",
+        "score": 0.5729371905326843
+      },
+      {
+        "id": "appendixc-s1-c4",
+        "chapter": "Appendix C: Git Commands",
+        "section": "Setup and Config",
+        "score": 0.5676198601722717
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+﻿id,set,answerable,question,top_score,decision,auto_result,answer,cited_sections,human_correct (fill in: yes/no),human_notes
+Q01,dev,True,How do I change the message of my last commit?,0.760,answered,ok,"To change the message of your last commit, run the command `git commit --amend` [1, 2, 3]. This loads the previous commit message into an editor session where you can make changes, save, and exit [1, 2]. 
+
+If you have made no changes since your last commit, running this command will keep the snapshot the same and only change your commit message [2].",Chapter 7: Git Tools / Rewriting History; Chapter 2: Git Basics / Undoing Things; Chapter 7: Git Tools / Rewriting History,,
+Q02,dev,True,What is the difference between git fetch and git pull?,0.718,answered,ok,"The `git fetch` command goes out to a remote project and downloads all the data that you do not have yet into your local repository, but it does not automatically merge it with any of your work or modify your working directory [1, 3, 4]. 
+
+In contrast, `git pull` is essentially a `git fetch` immediately followed by a `git merge`, which automatically fetches data from a remote and tries to merge it into your current branch [2, 3, 4].",Chapter 2: Git Basics / Working with Remotes; Chapter 2: Git Basics / Working with Remotes; Appendix C: Git Commands / Sharing and Updating Projects; Chapter 3: Git Branching / Remote Branches,,
+Q03,dev,True,How do I create a new branch and switch to it in one command?,0.738,answered,ok,"To create a new branch and switch to it in one command, you can use:
+
+* `git checkout -b <newbranchname>` [2, 5]
+* `git switch -c new-branch` (available in Git version 2.23 onwards, where the `-c` flag stands for create) [1]",Chapter 3: Git Branching / Branches in a Nutshell; Chapter 3: Git Branching / Branches in a Nutshell; Chapter 3: Git Branching / Basic Branching and Merging,,
+Q04,dev,True,What does git stash do?,0.737,answered,ok,"`git stash` takes the dirty state of your working directory—which includes your modified tracked files and staged changes—and saves it on a stack of unfinished changes so you can reapply them later, leaving your working directory clean [1, 2].",Chapter 7: Git Tools / Stashing and Cleaning; Chapter 7: Git Tools / Stashing and Cleaning,,
+Q05,dev,True,How do I tell Git to ignore certain files?,0.748,answered,ok,"To tell Git to ignore certain files and prevent them from being automatically added or shown as untracked, you can create a file named `.gitignore` listing patterns that match those files [3].",Chapter 2: Git Basics / Recording Changes to the Repository,,
+Q06,dev,True,What is the difference between a lightweight tag and an annotated tag?,0.773,answered,ok,"The differences between lightweight and annotated tags are:
+
+* **Lightweight tags:** These are very much like a branch that doesn't change and act simply as a pointer to a specific commit [2]. Internally, a lightweight tag is just a reference that never moves [1] or the commit checksum stored in a file, with no other information kept [3]. 
+* **Annotated tags:** These are more complex [1] and are stored as full objects in the Git database [2]. They are checksummed, contain the tagger's name, email, and date, include a tagging message, and can be signed and verified with GNU Privacy Guard (GPG) [2]. When you create an annotated tag, Git creates a tag object and then writes a reference pointing to that tag object rather than directly to the commit [1].",Chapter 10: Git Internals / Git References; Chapter 2: Git Basics / Tagging; Chapter 2: Git Basics / Tagging,,
+Q07,dev,True,How is rebasing different from merging?,0.747,answered,ok,"Merging takes the endpoints of two branches and merges them together using a three-way merge with their most recent common ancestor, creating a new merge commit [1, 2, 4]. 
+
+Rebasing takes the changes committed on one branch and replays them onto another line of work in the order they were introduced [1, 4]. It works by going to the common ancestor of the two branches, getting the diff introduced by each commit on your current branch, saving them to temporary files, resetting the current branch to the branch you are rebasing onto, and applying each change in turn [2]. 
+
+While the final snapshot of a rebased branch is the same as the final merge commit of a merged branch, the resulting history is different [1, 2]. Rebasing creates a linear history where it appears all work happened in series rather than in parallel, resulting in a cleaner history [2].",Chapter 3: Git Branching / Rebasing; Chapter 3: Git Branching / Rebasing; Chapter 3: Git Branching / Rebasing,,
+Q08,test,True,How do I set my name and email address for my commits?,0.738,answered,ok,"You can set your user name and email address for your commits by running the following commands: [1]
+
+```
+$ git config --global user.name ""John Doe""
+$ git config --global user.email johndoe@example.com
+```
+
+If you pass the `--global` option, you only need to do this once for your user on that system [1]. If you want to override this for a specific project, you can run the command without the `--global` option while you are in that project [1].",Chapter 1: Getting Started / First-Time Git Setup,,
+Q09,test,True,How can I unstage a file I added by mistake?,0.751,answered,ok,You can unstage a file by using the command `git restore --staged <file>` [1] or `git reset HEAD <file>` [2].,Chapter 2: Git Basics / Undoing Things; Chapter 2: Git Basics / Undoing Things,,
+Q10,test,True,How do I set up a local branch that tracks a remote branch?,0.763,answered,ok,"You can set up a local branch that tracks a remote branch in a few different ways:
+
+* **Using `git checkout -b`:** Run `git checkout -b <branch> <remote>/<branch>` to create a local branch based on a remote-tracking branch [2, 5].
+* **Using the `--track` shorthand:** Run `git checkout --track origin/serverfix` [1, 2].
+* **Using the shortcut:** If the branch name does not exist locally and matches a name on only one remote, simply run `git checkout serverfix` to have Git automatically create a tracking branch [1].
+* **Using `git branch`:** If you already have a local branch, you can explicitly set or change the upstream branch it tracks by using the `-u` or `--set-upstream-to` option (for example, `git branch -u origin/serverfix`) [1, 4].",Chapter 3: Git Branching / Remote Branches; Chapter 3: Git Branching / Remote Branches; Chapter 3: Git Branching / Remote Branches; Chapter 3: Git Branching / Remote Branches,,
+Q11,test,True,What are Git hooks and where are they stored?,0.734,answered,ok,"Git hooks are custom scripts that Git fires off when certain important actions occur [1]. They are stored in the `hooks` subdirectory of the Git directory, which is typically `.git/hooks` in most projects [1].",Chapter 8: Customizing Git / Git Hooks,,
+Q12,test,True,How do I squash several commits into one?,0.777,answered,ok,"You can squash several commits into one using either the interactive rebasing tool or the `reset` command.
+
+**Using Interactive Rebasing:**
+You can use the interactive rebasing tool to take a series of commits and meld them into a single commit [2]. By specifying `squash` (or `s`) instead of `pick` for the commits you want to combine, Git applies the changes and prompts you to merge the commit messages together into a single message [1, 2]. 
+
+**Using Reset:**
+You can quickly squash a series of commits (such as ""oops"" or ""WIP"" commits) by running `git reset --soft HEAD~2` (or however far back you need to go) to move your HEAD branch back to the older commit you want to keep, and then running `git commit` again [3].",Chapter 7: Git Tools / Rewriting History; Chapter 7: Git Tools / Rewriting History; Chapter 7: Git Tools / Reset Demystified,,
+Q13,test,True,What does git bisect do?,0.752,answered,ok,The `git bisect` command performs a binary search through your commit history to help you quickly identify which commit introduced an issue or bug [4].,Chapter 7: Git Tools / Debugging with Git,,
+Q14,test,True,"What is the difference between the soft, mixed and hard modes of git reset?",0.758,answered,ok,"The differences between the modes of `git reset` depend on which of the three trees (HEAD, the index, and the working directory) they affect:
+
+* **`--soft`**: Moves the branch that HEAD points to, but leaves the index and the working directory unchanged [2, 3, 5]. 
+* **`--mixed` (or default with no option)**: Moves the branch HEAD points to and updates the index to match HEAD, but leaves the working directory unchanged [1, 2, 3, 5].
+* **`--hard`**: Moves the branch HEAD points to, updates the index to match HEAD, and makes the working directory look like the index [1, 3]. This option is dangerous because it forcibly overwrites files in the working directory and can destroy uncommitted work [3].",Chapter 7: Git Tools / Reset Demystified; Chapter 7: Git Tools / Reset Demystified; Chapter 7: Git Tools / Reset Demystified; Chapter 7: Git Tools / Reset Demystified,,
+Q15,test,True,What is a blob object in Git?,0.742,answered,ok,"A blob object is a Git object used to store file content (similar to UNIX inodes or file contents), though it does not store the filename [1].",Chapter 10: Git Internals / Git Objects,,
+Q16,dev,False,What is the capital of France?,0.481,refused,ok,,,,
+Q17,dev,False,How do I set up a GitHub Actions workflow?,0.642,refused,ok,,,,
+Q18,dev,False,How do I use Git LFS to store large files?,0.678,refused,ok,,,,
+Q19,dev,False,How do I write a SQL JOIN query?,0.549,refused,ok,,,,
+Q20,dev,False,How do I use a CODEOWNERS file to assign reviewers?,0.646,refused,ok,,,,
+Q21,test,False,What is the best pizza topping?,0.510,refused,ok,,,,
+Q22,test,False,How do I turn on branch protection rules on GitHub?,0.641,refused,ok,,,,
+Q23,test,False,How do I configure Dependabot to update my dependencies?,0.633,refused,ok,,,,
+Q24,test,False,How do I set up GitLab CI pipelines?,0.647,refused,ok,,,,
+Q25,test,False,How do I install Python on Windows?,0.611,refused,ok,,,,

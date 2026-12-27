@@ -1,0 +1,34 @@
+{
+  "cutoff_used": 0.55,
+  "suggested_cutoff_from_dev": 0.505,
+  "dev": {
+    "answerable_questions": 7,
+    "unanswerable_questions": 5,
+    "retrieval_hit_at_5": 1.0,
+    "answer_rate": 1.0,
+    "citation_correct_of_answered": 1.0,
+    "keywords_found_of_answered": 1.0,
+    "auto_correct_of_answerable": 1.0,
+    "correct_refusal_of_unanswerable": 1.0
+  },
+  "test": {
+    "answerable_questions": 8,
+    "unanswerable_questions": 5,
+    "retrieval_hit_at_5": 1.0,
+    "answer_rate": 1.0,
+    "citation_correct_of_answered": 1.0,
+    "keywords_found_of_answered": 1.0,
+    "auto_correct_of_answerable": 1.0,
+    "correct_refusal_of_unanswerable": 1.0
+  },
+  "all": {
+    "answerable_questions": 15,
+    "unanswerable_questions": 10,
+    "retrieval_hit_at_5": 1.0,
+    "answer_rate": 1.0,
+    "citation_correct_of_answered": 1.0,
+    "keywords_found_of_answered": 1.0,
+    "auto_correct_of_answerable": 1.0,
+    "correct_refusal_of_unanswerable": 1.0
+  }
+}
