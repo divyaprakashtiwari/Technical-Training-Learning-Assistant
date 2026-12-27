@@ -86,12 +86,14 @@ def embed_texts(texts, task="RETRIEVAL_DOCUMENT"):
     return _normalise(np.array(vectors, dtype="float32"))
 
 
-def generate(prompt, system=None, temperature=0.2, max_tokens=2048):
+def generate(prompt, system=None, temperature=0.2, max_tokens=2048, json_mode=False):
     model = _model_name("LLM_MODEL")
     body = {
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
         "generationConfig": {"temperature": temperature, "maxOutputTokens": max_tokens},
     }
+    if json_mode:
+        body["generationConfig"]["responseMimeType"] = "application/json"
     if system:
         body["systemInstruction"] = {"parts": [{"text": system}]}
     data = _post(f"models/{model}:generateContent", body)

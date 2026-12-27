@@ -34,6 +34,17 @@ class Library:
         scores, ids = self.index.search(q, k)
         return [{"score": float(s), "chunk": self.chunks[i]} for s, i in zip(scores[0], ids[0]) if i >= 0]
 
+    def sections(self):
+        """Every (chapter, section, number of chunks), in book order."""
+        counts = {}
+        for c in self.chunks:
+            key = (c["chapter"], c["section"])
+            counts[key] = counts.get(key, 0) + 1
+        return [(chapter, section, n) for (chapter, section), n in counts.items()]
+
+    def section_chunks(self, chapter, section):
+        return [c for c in self.chunks if c["chapter"] == chapter and c["section"] == section]
+
 
 @lru_cache(maxsize=1)
 def get_library():
