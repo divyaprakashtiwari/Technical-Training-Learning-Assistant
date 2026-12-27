@@ -1132,5 +1132,391 @@
         "score": 0.5676198601722717
       }
     ]
+  },
+  "Q26": {
+    "top_score": 0.7563813924789429,
+    "llm_refused": false,
+    "reason": "",
+    "answer": "To fix this without making a new commit, stage the forgotten file and then use the `--amend` option [1, 2]:\n\n```\n$ git add forgotten_file\n$ git commit --amend\n``` [1]\n\nThis replaces your previous commit with a new one that includes the forgotten file [1].",
+    "cited": [
+      {
+        "chapter": "Chapter 2: Git Basics",
+        "section": "Undoing Things"
+      },
+      {
+        "chapter": "Chapter 2: Git Basics",
+        "section": "Undoing Things"
+      }
+    ],
+    "retrieved": [
+      {
+        "id": "chapter2-s4-c2",
+        "chapter": "Chapter 2: Git Basics",
+        "section": "Undoing Things",
+        "score": 0.7563813924789429
+      },
+      {
+        "id": "chapter2-s4-c1",
+        "chapter": "Chapter 2: Git Basics",
+        "section": "Undoing Things",
+        "score": 0.7266374826431274
+      },
+      {
+        "id": "chapter2-s4-c3",
+        "chapter": "Chapter 2: Git Basics",
+        "section": "Undoing Things",
+        "score": 0.7201718091964722
+      },
+      {
+        "id": "chapter2-s4-c10",
+        "chapter": "Chapter 2: Git Basics",
+        "section": "Undoing Things",
+        "score": 0.7139513492584229
+      },
+      {
+        "id": "chapter7-s6-c3",
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Rewriting History",
+        "score": 0.7112587690353394
+      }
+    ]
+  },
+  "Q27": {
+    "top_score": 0.7254834175109863,
+    "llm_refused": false,
+    "reason": "",
+    "answer": "The difference between `git reset --soft` and `git reset --hard` involves how many trees are affected and whether your working directory is modified:\n\n* **`git reset --soft`**: Moves the branch HEAD points to, but leaves your index (staging area) and working directory untouched [1, 3, 4]. It is safe for your working directory (`WD Safe?` is YES) [4].\n* **`git reset --hard`**: Moves the branch HEAD points to, makes the index look like HEAD, and makes the working directory look like the index [1, 2, 4]. This forcibly overwrites files in your working directory and can destroy uncommitted work, making it dangerous (`WD Safe?` is NO) [2, 4].",
+    "cited": [
+      {
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Reset Demystified"
+      },
+      {
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Reset Demystified"
+      },
+      {
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Reset Demystified"
+      },
+      {
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Reset Demystified"
+      }
+    ],
+    "retrieved": [
+      {
+        "id": "chapter7-s7-c8",
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Reset Demystified",
+        "score": 0.7254834175109863
+      },
+      {
+        "id": "chapter7-s7-c9",
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Reset Demystified",
+        "score": 0.7165447473526001
+      },
+      {
+        "id": "chapter7-s7-c7",
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Reset Demystified",
+        "score": 0.7129639387130737
+      },
+      {
+        "id": "chapter7-s7-c15",
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Reset Demystified",
+        "score": 0.7025995254516602
+      },
+      {
+        "id": "chapter7-s7-c1",
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Reset Demystified",
+        "score": 0.7004828453063965
+      }
+    ]
+  },
+  "Q28": {
+    "top_score": 0.7180191278457642,
+    "llm_refused": false,
+    "reason": "",
+    "answer": "When Git stops your merge due to a conflict, you can manually open the conflicted files and resolve the conflicts using the standard conflict-resolution markers (`<<<<<<<`, `=======`, and `>>>>>>>`) [1, 3]. You can choose one side, the other, or merge the contents yourself, making sure to remove the conflict-resolution lines completely [1]. \n\nAfter resolving each of the conflicted sections in each file, run `git add` on each file to stage it and mark the resolution [1]. Finally, run `git commit` to complete the merge [2]. \n\nAlternatively, if you want to back out of the merge and return to your state before you ran the command, you can use `git merge --abort` [4, 5].",
+    "cited": [
+      {
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Basic Branching and Merging"
+      },
+      {
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Basic Branching and Merging"
+      },
+      {
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Basic Branching and Merging"
+      },
+      {
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Advanced Merging"
+      },
+      {
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Advanced Merging"
+      }
+    ],
+    "retrieved": [
+      {
+        "id": "chapter3-s2-c9",
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Basic Branching and Merging",
+        "score": 0.7180191278457642
+      },
+      {
+        "id": "chapter3-s2-c7",
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Basic Branching and Merging",
+        "score": 0.7169328927993774
+      },
+      {
+        "id": "chapter3-s2-c8",
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Basic Branching and Merging",
+        "score": 0.7140913009643555
+      },
+      {
+        "id": "chapter7-s8-c5",
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Advanced Merging",
+        "score": 0.6945165991783142
+      },
+      {
+        "id": "chapter7-s8-c4",
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Advanced Merging",
+        "score": 0.6944711804389954
+      }
+    ]
+  },
+  "Q29": {
+    "top_score": 0.6944203972816467,
+    "llm_refused": false,
+    "reason": "",
+    "answer": "When you are branching and merging, everything is done only in your local Git repository without any communication with the server [2]. To delete a remote branch from the server, you use the `--delete` option to `git push` (for example, `git push origin --delete serverfix`) [1]. This simply removes the pointer from the server, which generally keeps the data for a while until a garbage collection runs [1].",
+    "cited": [
+      {
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Remote Branches"
+      },
+      {
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Branching Workflows"
+      }
+    ],
+    "retrieved": [
+      {
+        "id": "chapter3-s5-c14",
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Remote Branches",
+        "score": 0.6944203972816467
+      },
+      {
+        "id": "chapter3-s4-c5",
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Branching Workflows",
+        "score": 0.6548941135406494
+      },
+      {
+        "id": "chapter9-s1-c20",
+        "chapter": "Chapter 9: Git and Other Systems",
+        "section": "Git as a Client",
+        "score": 0.6434601545333862
+      },
+      {
+        "id": "chapter3-s5-c12",
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Remote Branches",
+        "score": 0.6415953636169434
+      },
+      {
+        "id": "chapter3-s5-c2",
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Remote Branches",
+        "score": 0.6412454843521118
+      }
+    ]
+  },
+  "Q30": {
+    "top_score": 0.7410576343536377,
+    "llm_refused": false,
+    "reason": "",
+    "answer": "Git initially stores its objects (such as blobs, trees, and commits) as separate files in your `.git/objects` directory [1, 3]. More broadly, the Git directory is where Git stores the metadata and object database for your project [5].",
+    "cited": [
+      {
+        "chapter": "Chapter 10: Git Internals",
+        "section": "Git Objects"
+      },
+      {
+        "chapter": "Chapter 10: Git Internals",
+        "section": "Git Objects"
+      },
+      {
+        "chapter": "Chapter 1: Getting Started",
+        "section": "What is Git?"
+      }
+    ],
+    "retrieved": [
+      {
+        "id": "chapter10-s2-c14",
+        "chapter": "Chapter 10: Git Internals",
+        "section": "Git Objects",
+        "score": 0.7410576343536377
+      },
+      {
+        "id": "chapter1-s3-c2",
+        "chapter": "Chapter 1: Getting Started",
+        "section": "What is Git?",
+        "score": 0.7348181009292603
+      },
+      {
+        "id": "chapter10-s2-c15",
+        "chapter": "Chapter 10: Git Internals",
+        "section": "Git Objects",
+        "score": 0.7331442832946777
+      },
+      {
+        "id": "chapter10-s2-c1",
+        "chapter": "Chapter 10: Git Internals",
+        "section": "Git Objects",
+        "score": 0.7311331033706665
+      },
+      {
+        "id": "chapter1-s3-c7",
+        "chapter": "Chapter 1: Getting Started",
+        "section": "What is Git?",
+        "score": 0.7288883924484253
+      }
+    ]
+  },
+  "Q31": {
+    "top_score": 0.6926721334457397,
+    "llm_refused": false,
+    "reason": "",
+    "answer": "Yes, you can use the `git stash` command to save the dirty state of your working directory (modified tracked files and staged changes) on a stack of unfinished changes [1]. This allows you to switch to another task without having to commit half-done work [1].",
+    "cited": [
+      {
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Stashing and Cleaning"
+      }
+    ],
+    "retrieved": [
+      {
+        "id": "chapter7-s3-c1",
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Stashing and Cleaning",
+        "score": 0.6926721334457397
+      },
+      {
+        "id": "chapter7-s3-c2",
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Stashing and Cleaning",
+        "score": 0.6714379191398621
+      },
+      {
+        "id": "chapter7-s3-c3",
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Stashing and Cleaning",
+        "score": 0.658988356590271
+      },
+      {
+        "id": "chapter3-s4-c4",
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Branching Workflows",
+        "score": 0.6579172611236572
+      },
+      {
+        "id": "chapter3-s2-c2",
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Basic Branching and Merging",
+        "score": 0.6529176235198975
+      }
+    ]
+  },
+  "Q32": {
+    "top_score": 0.6655147075653076,
+    "llm_refused": true,
+    "reason": "The passages found do not answer the question.",
+    "answer": "",
+    "cited": [],
+    "retrieved": [
+      {
+        "id": "chapter6-s1-c1",
+        "chapter": "Chapter 6: GitHub",
+        "section": "Account Setup and Configuration",
+        "score": 0.6655147075653076
+      },
+      {
+        "id": "chapter6-s4-c2",
+        "chapter": "Chapter 6: GitHub",
+        "section": "Managing an organization",
+        "score": 0.649968683719635
+      },
+      {
+        "id": "chapter6-s3-c1",
+        "chapter": "Chapter 6: GitHub",
+        "section": "Maintaining a Project",
+        "score": 0.6293902397155762
+      },
+      {
+        "id": "chapter6-s4-c1",
+        "chapter": "Chapter 6: GitHub",
+        "section": "Managing an organization",
+        "score": 0.6252772808074951
+      },
+      {
+        "id": "chapter4-s9-c1",
+        "chapter": "Chapter 4: Git on the Server",
+        "section": "Third Party Hosted Options",
+        "score": 0.6243132948875427
+      }
+    ]
+  },
+  "Q33": {
+    "top_score": 0.6676043272018433,
+    "llm_refused": true,
+    "reason": "The passages found do not answer the question.",
+    "answer": "",
+    "cited": [],
+    "retrieved": [
+      {
+        "id": "appendixa-s2-c1",
+        "chapter": "Appendix A: Git in Other Environments",
+        "section": "Git in Visual Studio",
+        "score": 0.6676043272018433
+      },
+      {
+        "id": "chapter7-s11-c41",
+        "chapter": "Chapter 7: Git Tools",
+        "section": "Submodules",
+        "score": 0.665375828742981
+      },
+      {
+        "id": "appendixa-s1-c1",
+        "chapter": "Appendix A: Git in Other Environments",
+        "section": "Graphical Interfaces",
+        "score": 0.6648327708244324
+      },
+      {
+        "id": "chapter3-s1-c9",
+        "chapter": "Chapter 3: Git Branching",
+        "section": "Branches in a Nutshell",
+        "score": 0.6643189191818237
+      },
+      {
+        "id": "chapter10-s8-c6",
+        "chapter": "Chapter 10: Git Internals",
+        "section": "Environment Variables",
+        "score": 0.6640856266021729
+      }
+    ]
   }
 }

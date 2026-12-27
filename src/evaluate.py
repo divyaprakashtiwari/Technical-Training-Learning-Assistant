@@ -20,6 +20,7 @@ QUESTIONS = Path("eval/questions.json")
 RAW = Path("results/eval_raw.json")
 CSV_FILE = Path("results/eval_results.csv")
 SUMMARY = Path("results/eval_summary.json")
+HUMAN_COLUMNS = ["human_correct (fill in: yes/no)", "human_notes"]
 PAUSE = 4    # seconds between questions, to stay under the free limit
 
 
@@ -123,6 +124,18 @@ def suggest_threshold(questions, raw):
     return median(best_scores), best
 
 
+def read_human_columns():
+    """The yes/no and the notes already typed into the CSV, by question id."""
+    if not CSV_FILE.exists():
+        return {}
+    with open(CSV_FILE, newline="", encoding="utf-8-sig") as f:
+        rows = list(csv.reader(f))
+    if not rows or HUMAN_COLUMNS[0] not in rows[0]:
+        return {}
+    a, b = rows[0].index(HUMAN_COLUMNS[0]), rows[0].index(HUMAN_COLUMNS[1])
+    return {r[0]: [r[a] if len(r) > a else "", r[b] if len(r) > b else ""] for r in rows[1:] if r}
+
+
 def spread(values):
     return f"min {min(values):.3f}, median {median(values):.3f}, max {max(values):.3f}" if values else "none"
 
@@ -148,7 +161,9 @@ def report(threshold=None):
         print(f"{i['id']}  {i['set']:5} {kind:13} {i['top_score']:.3f}  {decision:9}  {'ok' if i['ok'] else 'WRONG: ' + i['why']}")
 
     by_set = {name: summarise([i for i in items if i["set"] == name]) for name in ("dev", "test")}
-    by_set["all"] = summarise(items)
+    by_set["all"] = summarise([i for i in items if i["set"] != "hard"])        # the original dev + test questions
+    if any(i["set"] == "hard" for i in items):
+        by_set["hard"] = summarise([i for i in items if i["set"] == "hard"])   # the harder extra set, kept apart
     for name, s in by_set.items():
         print(f"\n{name.upper()} questions")
         for k, v in s.items():
@@ -167,17 +182,18 @@ def report(threshold=None):
     with open(SUMMARY, "w", encoding="utf-8") as f:
         json.dump({"cutoff_used": t, "suggested_cutoff_from_dev": suggested, **by_set}, f, indent=2)
 
+    kept = read_human_columns()      # whatever you already typed in the CSV is carried over, never wiped
     with open(CSV_FILE, "w", newline="", encoding="utf-8-sig") as f:
         w = csv.writer(f)
         w.writerow(["id", "set", "answerable", "question", "top_score", "decision", "auto_result", "answer",
-                    "cited_sections", "human_correct (fill in: yes/no)", "human_notes"])
+                    "cited_sections"] + HUMAN_COLUMNS)
         by_id = {q["id"]: q for q in questions}
         for i in items:
             r = raw[i["id"]]
             w.writerow([i["id"], i["set"], i["answerable"], by_id[i["id"]]["question"], f"{i['top_score']:.3f}",
                         "answered" if i["answered"] else "refused", "ok" if i["ok"] else i["why"],
                         r["answer"] if i["answered"] else "", "; ".join(f"{c['chapter']} / {c['section']}" for c in r["cited"]),
-                        "", ""])
+                        *kept.get(i["id"], ["", ""])])
     print(f"\nSaved {SUMMARY} and {CSV_FILE}")
 
 

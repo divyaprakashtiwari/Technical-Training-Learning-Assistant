@@ -60,3 +60,25 @@ Q22,test,False,How do I turn on branch protection rules on GitHub?,0.641,refused
 Q23,test,False,How do I configure Dependabot to update my dependencies?,0.633,refused,ok,,,,
 Q24,test,False,How do I set up GitLab CI pipelines?,0.647,refused,ok,,,,
 Q25,test,False,How do I install Python on Windows?,0.611,refused,ok,,,,
+Q26,hard,True,I committed too early and forgot to include a file. How can I fix that without making a new commit?,0.756,answered,ok,"To fix this without making a new commit, stage the forgotten file and then use the `--amend` option [1, 2]:
+
+```
+$ git add forgotten_file
+$ git commit --amend
+``` [1]
+
+This replaces your previous commit with a new one that includes the forgotten file [1].",Chapter 2: Git Basics / Undoing Things; Chapter 2: Git Basics / Undoing Things,,
+Q27,hard,True,waht is the diffrence between git reste --soft and --hard?,0.725,answered,ok,"The difference between `git reset --soft` and `git reset --hard` involves how many trees are affected and whether your working directory is modified:
+
+* **`git reset --soft`**: Moves the branch HEAD points to, but leaves your index (staging area) and working directory untouched [1, 3, 4]. It is safe for your working directory (`WD Safe?` is YES) [4].
+* **`git reset --hard`**: Moves the branch HEAD points to, makes the index look like HEAD, and makes the working directory look like the index [1, 2, 4]. This forcibly overwrites files in your working directory and can destroy uncommitted work, making it dangerous (`WD Safe?` is NO) [2, 4].",Chapter 7: Git Tools / Reset Demystified; Chapter 7: Git Tools / Reset Demystified; Chapter 7: Git Tools / Reset Demystified; Chapter 7: Git Tools / Reset Demystified,,
+Q28,hard,True,My teammate and I changed the same line and Git stopped my merge. What do I do?,0.718,answered,ok,"When Git stops your merge due to a conflict, you can manually open the conflicted files and resolve the conflicts using the standard conflict-resolution markers (`<<<<<<<`, `=======`, and `>>>>>>>`) [1, 3]. You can choose one side, the other, or merge the contents yourself, making sure to remove the conflict-resolution lines completely [1]. 
+
+After resolving each of the conflicted sections in each file, run `git add` on each file to stage it and mark the resolution [1]. Finally, run `git commit` to complete the merge [2]. 
+
+Alternatively, if you want to back out of the merge and return to your state before you ran the command, you can use `git merge --abort` [4, 5].",Chapter 3: Git Branching / Basic Branching and Merging; Chapter 3: Git Branching / Basic Branching and Merging; Chapter 3: Git Branching / Basic Branching and Merging; Chapter 7: Git Tools / Advanced Merging; Chapter 7: Git Tools / Advanced Merging,,
+Q29,hard,True,What is the difference between deleting a branch on my computer and removing it from the server?,0.694,answered,ok,"When you are branching and merging, everything is done only in your local Git repository without any communication with the server [2]. To delete a remote branch from the server, you use the `--delete` option to `git push` (for example, `git push origin --delete serverfix`) [1]. This simply removes the pointer from the server, which generally keeps the data for a while until a garbage collection runs [1].",Chapter 3: Git Branching / Remote Branches; Chapter 3: Git Branching / Branching Workflows,,
+Q30,hard,True,Where does Git actually keep the data for my commits on disk?,0.741,answered,ok,"Git initially stores its objects (such as blobs, trees, and commits) as separate files in your `.git/objects` directory [1, 3]. More broadly, the Git directory is where Git stores the metadata and object database for your project [5].",Chapter 10: Git Internals / Git Objects; Chapter 10: Git Internals / Git Objects; Chapter 1: Getting Started / What is Git?,,
+Q31,hard,True,Can I temporarily set aside half-finished work so I can switch to another task?,0.693,answered,ok,"Yes, you can use the `git stash` command to save the dirty state of your working directory (modified tracked files and staged changes) on a stack of unfinished changes [1]. This allows you to switch to another task without having to commit half-done work [1].",Chapter 7: Git Tools / Stashing and Cleaning,,
+Q32,hard,False,Which GitHub plan is cheapest for private repositories?,0.666,refused,ok,,,,
+Q33,hard,False,What are the newest features in the latest Git release?,0.668,refused,ok,,,,

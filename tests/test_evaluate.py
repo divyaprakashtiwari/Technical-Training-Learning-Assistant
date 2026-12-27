@@ -70,3 +70,37 @@ def test_report_writes_files_and_needs_no_api(tmp_path, monkeypatch, capsys):
     assert "Score cutoff used: 0.6" in out and "TEST questions" in out
     assert json.load(open(tmp_path / "sum.json"))["cutoff_used"] == 0.6
     assert (tmp_path / "out.csv").read_text(encoding="utf-8-sig").startswith("id,set,answerable")
+
+
+def test_answers_you_typed_into_the_csv_survive_a_new_report(tmp_path, monkeypatch):
+    for name, file in [("QUESTIONS", "q.json"), ("RAW", "raw.json"), ("CSV_FILE", "out.csv"), ("SUMMARY", "sum.json")]:
+        monkeypatch.setattr(evaluate, name, tmp_path / file)
+    json.dump(QUESTIONS, open(tmp_path / "q.json", "w"))
+    json.dump(RAW, open(tmp_path / "raw.json", "w"))
+    evaluate.report(0.6)
+
+    import csv
+    with open(tmp_path / "out.csv", newline="", encoding="utf-8-sig") as f:
+        rows = list(csv.reader(f))
+    rows[1][-2], rows[1][-1] = "yes", "checked against the book"          # a person fills in the first row
+    with open(tmp_path / "out.csv", "w", newline="", encoding="utf-8-sig") as f:
+        csv.writer(f).writerows(rows)
+
+    evaluate.report(0.65)                                                  # run the report again
+    with open(tmp_path / "out.csv", newline="", encoding="utf-8-sig") as f:
+        again = list(csv.reader(f))
+    assert again[1][-2:] == ["yes", "checked against the book"]
+
+
+def test_the_hard_set_is_reported_apart_and_left_out_of_all(tmp_path, monkeypatch, capsys):
+    for name, file in [("QUESTIONS", "q.json"), ("RAW", "raw.json"), ("CSV_FILE", "out.csv"), ("SUMMARY", "sum.json")]:
+        monkeypatch.setattr(evaluate, name, tmp_path / file)
+    hard = {"id": "H1", "set": "hard", "answerable": True, "question": "q", "expected": [["Chapter 2", "Undoing Things"]],
+            "keywords": ["--amend"]}
+    json.dump(QUESTIONS + [hard], open(tmp_path / "q.json", "w"))
+    json.dump({**RAW, "H1": result(0.8, text="use --amend [1]")}, open(tmp_path / "raw.json", "w"))
+    evaluate.report(0.6)
+    saved = json.load(open(tmp_path / "sum.json"))
+    assert saved["hard"]["answerable_questions"] == 1
+    assert saved["all"]["answerable_questions"] == 2          # the hard question is not counted here
+    assert "HARD questions" in capsys.readouterr().out

@@ -324,5 +324,131 @@
     "expected": [],
     "keywords": [],
     "note": "far from the topic"
+  },
+  {
+    "id": "Q26",
+    "set": "hard",
+    "answerable": true,
+    "question": "I committed too early and forgot to include a file. How can I fix that without making a new commit?",
+    "expected": [
+      [
+        "Chapter 2",
+        "Undoing Things"
+      ]
+    ],
+    "keywords": [
+      "--amend"
+    ],
+    "note": "reworded, no keywords from the book"
+  },
+  {
+    "id": "Q27",
+    "set": "hard",
+    "answerable": true,
+    "question": "waht is the diffrence between git reste --soft and --hard?",
+    "expected": [
+      [
+        "Chapter 7",
+        "Reset Demystified"
+      ]
+    ],
+    "keywords": [
+      "--soft",
+      "--hard"
+    ],
+    "note": "typos"
+  },
+  {
+    "id": "Q28",
+    "set": "hard",
+    "answerable": true,
+    "question": "My teammate and I changed the same line and Git stopped my merge. What do I do?",
+    "expected": [
+      [
+        "Chapter 3",
+        "Basic Branching and Merging"
+      ]
+    ],
+    "keywords": [
+      "conflict"
+    ],
+    "note": "a situation, not a command"
+  },
+  {
+    "id": "Q29",
+    "set": "hard",
+    "answerable": true,
+    "question": "What is the difference between deleting a branch on my computer and removing it from the server?",
+    "expected": [
+      [
+        "Chapter 3",
+        "Branch Management"
+      ],
+      [
+        "Chapter 3",
+        "Remote Branches"
+      ]
+    ],
+    "keywords": [
+      "--delete",
+      "-d",
+      "delete"
+    ],
+    "note": "needs two sections"
+  },
+  {
+    "id": "Q30",
+    "set": "hard",
+    "answerable": true,
+    "question": "Where does Git actually keep the data for my commits on disk?",
+    "expected": [
+      [
+        "Chapter 10",
+        "Git Objects"
+      ],
+      [
+        "Chapter 10",
+        "Plumbing and Porcelain"
+      ]
+    ],
+    "keywords": [
+      ".git/objects",
+      "objects"
+    ],
+    "note": "indirect wording, two sections could answer"
+  },
+  {
+    "id": "Q31",
+    "set": "hard",
+    "answerable": true,
+    "question": "Can I temporarily set aside half-finished work so I can switch to another task?",
+    "expected": [
+      [
+        "Chapter 7",
+        "Stashing and Cleaning"
+      ]
+    ],
+    "keywords": [
+      "stash"
+    ],
+    "note": "the word stash is never used"
+  },
+  {
+    "id": "Q32",
+    "set": "hard",
+    "answerable": false,
+    "question": "Which GitHub plan is cheapest for private repositories?",
+    "expected": [],
+    "keywords": [],
+    "note": "the book only points to github.com/pricing, it gives no prices. A reply that says the book has no prices is fine, so judge this one by hand."
+  },
+  {
+    "id": "Q33",
+    "set": "hard",
+    "answerable": false,
+    "question": "What are the newest features in the latest Git release?",
+    "expected": [],
+    "keywords": [],
+    "note": "the book does not cover recent releases"
   }
 ]

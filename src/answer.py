@@ -5,7 +5,7 @@ from src import llm
 from src.retrieve import get_library
 
 TOP_K = 5
-MIN_SCORE = 0.55          # a first guess. We set it properly when we test the 15+ questions.
+MIN_SCORE = 0.60          # a first guess. We set it properly when we test the 15+ questions.
 NOT_IN_BOOK = "NOT_IN_BOOK"
 
 SYSTEM = f"""You are a teaching assistant for the Pro Git book.
