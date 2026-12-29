@@ -6,7 +6,7 @@ import streamlit as st
 
 from src import llm
 from src.answer import ask
-from src.present import chapters_of, count_from_rate, mark_citations, sections_of, superscript
+from src.present import chapters_of, count_from_rate, human_summary, mark_citations, sections_of, superscript
 from src.retrieve import get_library
 from src.study import practice, revise
 
@@ -69,7 +69,9 @@ def nothing_found(result):
     left, right = st.columns([5, 3], gap="large")
     with left:
         st.markdown('<p class="refusal">The book does not answer this.</p>', unsafe_allow_html=True)
-        st.write(result["reason"] + " Try rewording the question, or pick a section from the Revise tab.")
+        if not result["reason"].startswith("The book does not seem"):
+            st.write(result["reason"])
+        st.write("Try rewording the question, or pick a section from the Revise tab.")
     with right:
         near = result.get("retrieved", [])[:3]
         if near:
@@ -200,6 +202,14 @@ with tab_checked:
                      f"of {h['answerable_questions']} answerable ones right by the automatic check and refused "
                      f"{count_from_rate(h['correct_refusal_of_unanswerable'], h['unanswerable_questions'])} of "
                      f"{h['unanswerable_questions']} that the book cannot answer.")
+        hand = human_summary(ROOT / "results" / "eval_results.csv")
+        if hand:
+            ay, an = hand["answered_main"]
+            hy, hn = hand["answered_hard"]
+            st.write(f"I also read the answers by hand against the book. Of the {ay + an} answers in the main set, "
+                     f"{ay} were right. Of the {hy + hn} in the harder set, {hy} were right"
+                     + (", and the one that was not (a question that needed two sections) was marked correct by the "
+                        "automatic check." if hn else "."))
         st.write("These numbers are rough. The set is small, I wrote the questions myself, and the check for "
                  "\u201ccorrect\u201d looks for the right section and a few expected words, so it can miss a wrong "
                  "answer. Treat it as a first test, not a guarantee.")
